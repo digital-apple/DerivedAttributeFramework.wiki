@@ -1,4 +1,4 @@
-To translate any of the words or phrases used by this plugin, one can override any of the following game settings:
+To translate any of the words or phrases used by this plugin, you must override the following game settings:
 
 These do not exist by default, so you must create them in your own plugin using SSEEdit.
 * `sDAF_CurrentlyIncreasing`
