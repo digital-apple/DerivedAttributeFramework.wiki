@@ -1,4 +1,4 @@
-To add or edit a new derived attribute, you must edit `DerivedAttributeFramework.toml` under the `**Attributes**` section:
+To add or edit a new derived attribute, you must edit `DerivedAttributeFramework.toml` under the `Attributes` section:
 
 Basic Syntax:
 ```toml
@@ -41,7 +41,7 @@ Extra values can be added for both main and derived attributes, the player recei
 Attribute = "Health"
 Weight = 5.0
 
-# No extra derived attributes are granted when choosing **CarryWeight**!
+# No extra derived attributes are granted when choosing 'CarryWeight'!
 [[Attributes.Derived]]
 Attribute = "CarryWeight"
 Weight = 5.5
@@ -50,12 +50,12 @@ Weight = 5.5
 Attribute = "MeleeDamage"
 Weight = 1.5
 
-# The player receives extra derived **Enchanting** levels, but only if **MeleeDamage** was chosen.
+# The player receives extra derived **Enchanting** levels, but only if 'MeleeDamage' was chosen.
 [[Attributes.Derived.Extra]]
 Attribute = "Enchanting"
 Weight = 1.6
 
-# The player receives every attribute below if **Health** was chosen.
+# The player receives every attribute below if 'Health' was chosen.
 [[Attributes.Extra]]
 Attribute = "Alchemy"
 Weight = 4.0
