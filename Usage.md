@@ -37,8 +37,6 @@ Weight = 1.25
 ```
 Extra values can be added for both main and derived attributes, the player receives every extra attribute that is owned by their selected attribute:
 ```toml
-# # Health
-
 [[Attributes]]
 Attribute = "Health"
 Weight = 5.0
@@ -52,7 +50,7 @@ Weight = 5.5
 Attribute = "MeleeDamage"
 Weight = 1.5
 
-# The player receives extra derived **Enchanting** levels, but only if 'MeleeDamage' was chosen.
+# The player receives extra derived 'Enchanting' levels, but only if 'MeleeDamage' was chosen.
 [[Attributes.Derived.Extra]]
 Attribute = "Enchanting"
 Weight = 1.6
