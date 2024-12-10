@@ -1,5 +1,7 @@
 To add or edit a new derived attribute, you must edit `DerivedAttributeFramework.toml` under the `Attributes` section:
 
+Attribute names uses their default identifiers. They can be seen in [UESP](https://en.uesp.net/wiki/Skyrim_Mod:Actor_Value_Indices).
+
 Basic Syntax:
 ```toml
 # Main section.
