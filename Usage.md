@@ -35,7 +35,7 @@ Weight = 0.005
 Attribute = "ShoutRecoveryMult"
 Weight = 1.25
 ```
-Extra values can be added for both main and derived attributes, the player receives every extra attribute that is owned by their selected attribute:
+**Optionally**, extra values can be added for both main and derived attributes, the player receives every extra attribute that is owned by their selected attribute:
 ```toml
 [[Attributes]]
 Attribute = "Health"
