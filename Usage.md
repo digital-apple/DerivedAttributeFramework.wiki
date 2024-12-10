@@ -69,7 +69,8 @@ Optionally, Global Variables can be included under an entry. When set, the Weigh
 [[Attributes]]
 Attribute = "Health"
 Weight = 5.0
-Global = "0x123~Skyrim.esm" # The default weight '5.0' is ignored and whatever value the global variable of form id 0x123 contains is used instead.
+Global = "0x123~Skyrim.esm" # The default weight '5.0' is ignored and whatever value 
+                            # the global variable of form id 0x123 contains is used instead.
 
 [[Attributes.Derived]]
 Attribute = "MeleeDamage"
