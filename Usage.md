@@ -2,7 +2,7 @@ To add or edit a new derived attribute, you must edit `DerivedAttributeFramework
 
 Basic Syntax:
 ```
-# Main section.
+- Main section.
 [[Attributes]]
 # Target attribute. Only Health, Magicka or Stamina are supported by default.
 Attribute = "Health"
