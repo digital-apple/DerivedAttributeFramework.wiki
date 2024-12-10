@@ -1,8 +1,8 @@
 To add or edit a new derived attribute, you must edit `DerivedAttributeFramework.toml` under the `**Attributes**` section:
 
 Basic Syntax:
-```
-- Main section.
+```toml
+Main section.
 [[Attributes]]
 # Target attribute. Only Health, Magicka or Stamina are supported by default.
 Attribute = "Health"
