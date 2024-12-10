@@ -15,3 +15,21 @@ Weight = 5.0
 Attribute = "MeleeDamage"
 Weight = 1.5
 ```
+While at least one derived attribute is required, you can add as many as you want to the list:
+```toml
+[[Attributes]]
+Attribute = "Health"
+Weight = 5.0
+
+[[Attributes.Derived]]
+Attribute = "MeleeDamage"
+Weight = 1.5
+
+[[Attributes.Derived]]
+Attribute = "WeaponSpeedMult"
+Weight = 0.005
+
+[[Attributes.Derived]]
+Attribute = "ShoutRecoveryMult"
+Weight = 1.25
+```
