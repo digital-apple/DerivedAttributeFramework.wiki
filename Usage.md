@@ -33,3 +33,35 @@ Weight = 0.005
 Attribute = "ShoutRecoveryMult"
 Weight = 1.25
 ```
+Extra values can be added for both main and derived attributes, the player receives every extra attribute that is owned by their selected attribute:
+```toml
+# # Health
+
+[[Attributes]]
+Attribute = "Health"
+Weight = 5.0
+
+# No extra derived attributes are granted when choosing **CarryWeight**!
+[[Attributes.Derived]]
+Attribute = "CarryWeight"
+Weight = 5.5
+
+[[Attributes.Derived]]
+Attribute = "MeleeDamage"
+Weight = 1.5
+
+# The player receives extra derived **Enchanting** levels, but only if **MeleeDamage** was chosen.
+[[Attributes.Derived.Extra]]
+Attribute = "Enchanting"
+Weight = 1.6
+
+# The player receives every attribute below if **Health** was chosen.
+[[Attributes.Extra]]
+Attribute = "Alchemy"
+Weight = 4.0
+
+[[Attributes.Extra]]
+Attribute = "PoisonResist"
+Weight = 1.0
+
+```
