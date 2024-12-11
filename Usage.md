@@ -6,7 +6,7 @@ Basic Syntax:
 ```toml
 # Main section.
 [[Attributes]]
-# Target attribute. Only Health, Magicka or Stamina are supported by default.
+# Target main attribute. Only Health, Magicka or Stamina are supported by default.
 Attribute = "Health"
 # The amount (magnitude) of the target attribute that the player receives per level up.
 Weight = 5.0
@@ -16,6 +16,22 @@ Weight = 5.0
 # Target derived attribute.
 Attribute = "MeleeDamage"
 Weight = 1.5
+
+[[Attributes]]
+Attribute = "Magicka"
+Weight = 7.0
+
+[[Attributes.Derived]]
+Attribute = "AlterationMod"
+Weight = 0.625
+
+[[Attributes]]
+Attribute = "Stamina"
+Weight = 6.0
+
+[[Attributes.Derived]]
+Attribute = "SpeedMult"
+Weight = 0.3
 ```
 While at least one derived attribute is required, you can add as many as you want to the list:
 ```toml
